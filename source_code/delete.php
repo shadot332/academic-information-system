@@ -1,4 +1,6 @@
 <?php
+require_once "auth.php";
+requireRole(["Admin"]);
 $conn = new mysqli("localhost", "root", "", "academic_information_system");
 
 if ($conn->connect_error) {

@@ -1,5 +1,7 @@
 
 <?php
+require_once "auth.php";
+requireRole(["Admin"]);
 $conn = new mysqli(
     "localhost",
     "root",
@@ -149,14 +151,16 @@ if ($students && $students->num_rows > 0) {
     <td><?php echo htmlspecialchars($row['phone'] ?? ''); ?></td>
     <td><?php echo $row['department_id']; ?></td>
 
-   <td>
-    <a href="edit.php?id=<?php echo $row['student_id']; ?>">Edit</a>
+    <td>
+       <a href="edit.php?id=<?php echo $row['student_id']; ?>">Edit</a>
 
-    <a href="delete.php?id=<?php echo $row['student_id']; ?>"
-       onclick="return confirm('Are you sure you want to delete this student?');">
-       Delete
-    </a>
-</td>
+<a href="delete.php?id=<?php echo $row['student_id']; ?>"
+   onclick="return confirm('Are you sure you want to delete this student?');">
+   Delete
+</a>
+            Edit
+        </a>
+    </td>
 </tr>
 
 <?php

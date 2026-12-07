@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+  <course>
+    <course_code>BUS2100</course_code>
+    <course_name>Business Management</course_name>
+    <credit_hours>3</credit_hours>
+    <department_id>2</department_id>
+  </course>
+  <course>
+    <course_code>DBS2100</course_code>
+    <course_name>Database Systems</course_name>
+    <credit_hours>3</credit_hours>
+    <department_id>1</department_id>
+  </course>
+  <course>
+    <course_code>PROG2100</course_code>
+    <course_name>Application Programming</course_name>
+    <credit_hours>3</credit_hours>
+    <department_id>1</department_id>
+  </course>
+  <course>
+    <course_code>TEST1000</course_code>
+    <course_name>AIS Testing Course</course_name>
+    <credit_hours>1</credit_hours>
+    <department_id>1</department_id>
+  </course>
+</courses>
